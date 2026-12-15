@@ -1,0 +1,31 @@
+# Local-only notes with account details. Never commit.
+docs/setup-checklist.md
+docs/private/
+
+# Terraform working files
+.terraform/
+.terraform.lock.hcl.bak
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+
+# Terraform state can hold secrets and resource details
+*.tfstate
+*.tfstate.*
+
+# Variable files often hold account-specific or secret values.
+# Commit only example files.
+*.tfvars
+*.tfvars.json
+!*.example.tfvars
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Environment and credential files
+.env
+.env.*
